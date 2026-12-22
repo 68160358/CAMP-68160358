@@ -13,6 +13,10 @@
                     <td><input type="text" id="fname" name="fname"></td>
                 </tr>
                 <tr>
+                    <td><label for="fname">ชื่อ2</label></td>
+                    <td><input type="text" id="fname" name="fname"></td>
+                </tr>
+                <tr>
                     <td><label for="lname">นามสกุล</label></td>
                     <td><input type="text" id="lname" name="lname"></td>
                 </tr>
