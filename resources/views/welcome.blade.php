@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="{{ asset('asset/mystyle.css') }}">
 </head>
 <body>
-    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 95vh;">
 
+    <div class="form-card">
         <h1>Workshop #HTML - FORM</h1>
 
         <form>
@@ -31,7 +31,7 @@
                 </tr>
                 <tr>
                     <td class="col"><label>เพศ</label></td>
-                    <td class="col">
+                    <td class="choice-group">
                         <input type="radio" id="male" name="gender" value="male">
                         <label for="male">ชาย</label>
 
@@ -45,7 +45,7 @@
                 </tr>
                 <tr>
                     <td class="col"><label for="address">ที่อยู่</label></td>
-                    <td><textarea id="address" name="address" rows="4" cols="30"></textarea></td>
+                    <td><textarea id="address" name="address" rows="4"></textarea></td>
                 </tr>
                 <tr>
                     <td class="col"><label for="favcolor">สีที่ชอบ</label></td>
@@ -60,7 +60,7 @@
                 </tr>
                 <tr>
                     <td class="col"><label>แนวเพลงที่ชอบ</label></td>
-                    <td class="col">
+                    <td class="choice-group">
                         <input type="radio" id="music1" name="music" value="เพื่อชีวิต">
                         <label for="music1">เพื่อชีวิต</label>
 
@@ -72,25 +72,22 @@
                     </td>
                 </tr>
                 <tr>
-                    <td colspan="2" class="col">
-                        <br>
+                    <td colspan="2" class="consent-row">
                         <input type="checkbox" id="consent" name="consent" value="yes">
                         <label for="consent">ยินยอมให้เก็บข้อมูล</label>
                     </td>
                 </tr>
                 <tr>
-                    <td>
-                        <br>
-                        <input type="reset" value="Reset">
+                    <td class="btn-row">
+                        <input type="reset" value="Reset" class="btn-reset">
                     </td>
-                    <td style="text-align: right;">
-                        <br>
-                        <input type="submit" value="Submit">
+                    <td class="btn-row btn-right">
+                        <input type="submit" value="Submit" class="btn-submit">
                     </td>
                 </tr>
             </table>
         </form>
-
     </div>
+
 </body>
 </html>
