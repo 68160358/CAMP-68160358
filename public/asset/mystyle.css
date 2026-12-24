@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
 
+/*พื้นหลังเว็ปสีครีมอ่อนกับจัดกรอบให้อยู่ตรงกลาง*/
 body {
     font-family: "Sarabun", sans-serif;
     background-color: #F7F5F0;
@@ -12,18 +13,18 @@ body {
     align-items: center;
     box-sizing: border-box;
 }
-
+/*กรอบฟอร์มแนวตั้งสีขาว*/
 .form-card {
     background-color: #FFFFFF;
     width: 100%;
-    max-width: 560px;
+    max-width: 560px;           /* คุมความกว้างให้เป็นแนวตั้ง*/
     padding: 40px 45px;
-    border-radius: 16px;
+    border-radius: 16px;        /* ปรับมุมโค้งมน */
     border: 1px solid #EAE5DC;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); /* เงาฟุ้งๆ */
     box-sizing: border-box;
 }
-
+/*หัวข้อชื่อ Workshop*/
 h1 {
     color: #2C3E50;
     text-align: center;
@@ -32,7 +33,7 @@ h1 {
     margin-top: 0;
     margin-bottom: 30px;
 }
-
+/* ปรับระยะห่างทั้งแนวนอนกับตั้ง */
 table {
     width: 100%;
     border-collapse: separate;
@@ -69,7 +70,7 @@ textarea {
     padding: 9px 12px;
     border: 1px solid #D5D5D5;
     border-radius: 8px;
-    font-family: "Sarabun", sans-serif;
+    font-family: "Sarabun", sans-serif; /*บังคับให้ช่องกรอกใช้ฟอนต์ Sarabun*/
     font-size: 15px;
     background-color: #FAFAFA;
     box-sizing: border-box;
@@ -81,7 +82,6 @@ input[type="date"]:focus,
 select:focus,
 textarea:focus {
     outline: none;
-    border-color: #2E8B57;
     background-color: #FFFFFF;
 }
 
@@ -99,7 +99,7 @@ input[type="file"] {
 .consent-row label {
     cursor: pointer;
 }
-
+/* แถวปุ่มกดและการเล่นสีตอนเอาเมาส์ชี้ (Hover) */
 .btn-row {
     padding-top: 15px;
 }
@@ -118,7 +118,7 @@ input[type="file"] {
     cursor: pointer;
     transition: 0.2s;
 }
-
+/* ปุ่ม Reset: ปกติสีเทาครีมอ่อน -> เมาส์ชี้แล้วเป็นสีแดงหม่น */
 .btn-reset {
     background-color: #F0EFEA;
     color: #555555;
@@ -130,7 +130,7 @@ input[type="file"] {
     color: #FFFFFF;
     border-color: #D9534F;
 }
-
+/* ปุ่ม Submit: ปกติสีเทาเข้ม -> เมาส์ชี้แล้วเป็นสีเขียว */
 .btn-submit {
     background-color: #2C3E50;
     color: #FFFFFF;
