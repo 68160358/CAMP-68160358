@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+
+/*พื้นหลังเว็ปสีครีมอ่อนกับจัดกรอบให้อยู่ตรงกลาง*/
+body {
+    font-family: "Sarabun", sans-serif;
+    background-color: #F7F5F0;
+    color: #333333;
+    margin: 0;
+    padding: 30px 15px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+/*กรอบฟอร์มแนวตั้งสีขาว*/
+.form-card {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 560px;           /* คุมความกว้างให้เป็นแนวตั้ง*/
+    padding: 40px 45px;
+    border-radius: 16px;        /* ปรับมุมโค้งมน */
+    border: 1px solid #EAE5DC;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); /* เงาฟุ้งๆ */
+    box-sizing: border-box;
+}
+/*หัวข้อชื่อ Workshop*/
+h1 {
+    color: #2C3E50;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+/* ปรับระยะห่างทั้งแนวนอนกับตั้ง */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 16px;
+}
+
+td {
+    vertical-align: top;
+}
+
+.col {
+    font-weight: 600;
+    color: #4A4A4A;
+    padding-right: 30px;
+    padding-top: 7px;
+    white-space: nowrap;
+}
+
+
+.choice-group {
+    padding-top: 7px;
+}
+
+.choice-group label {
+    margin-right: 16px;
+    cursor: pointer;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #D5D5D5;
+    border-radius: 8px;
+    font-family: "Sarabun", sans-serif; /*บังคับให้ช่องกรอกใช้ฟอนต์ Sarabun*/
+    font-size: 15px;
+    background-color: #FAFAFA;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    background-color: #FFFFFF;
+}
+
+input[type="file"] {
+    font-family: "Sarabun", sans-serif;
+    font-size: 14px;
+    padding-top: 5px;
+}
+
+.consent-row {
+    padding-top: 10px;
+    font-weight: 500;
+}
+
+.consent-row label {
+    cursor: pointer;
+}
+/* แถวปุ่มกดและการเล่นสีตอนเอาเมาส์ชี้ (Hover) */
+.btn-row {
+    padding-top: 15px;
+}
+
+.btn-right {
+    text-align: right;
+}
+
+.btn-reset,
+.btn-submit {
+    font-family: "Sarabun", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+/* ปุ่ม Reset: ปกติสีเทาครีมอ่อน -> เมาส์ชี้แล้วเป็นสีแดงหม่น */
+.btn-reset {
+    background-color: #F0EFEA;
+    color: #555555;
+    border: 1px solid #D5D2C8;
+}
+
+.btn-reset:hover {
+    background-color: #D9534F;
+    color: #FFFFFF;
+    border-color: #D9534F;
+}
+/* ปุ่ม Submit: ปกติสีเทาเข้ม -> เมาส์ชี้แล้วเป็นสีเขียว */
+.btn-submit {
+    background-color: #2C3E50;
+    color: #FFFFFF;
+    border: 1px solid #2C3E50;
+}
+
+.btn-submit:hover {
+    background-color: #2E8B57;
+    border-color: #2E8B57;
+}
