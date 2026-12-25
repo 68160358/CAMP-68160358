@@ -1,11 +1,20 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Workshop #HTML - FORM</title>
     <link rel="stylesheet" href="{{ asset('asset/mystyle.css') }}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
+    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
+
 <body>
 
     <div class="form-card">
@@ -45,7 +54,9 @@
                 </tr>
                 <tr>
                     <td class="col"><label for="address">ที่อยู่</label></td>
-                    <td><textarea id="address" name="address" rows="4"></textarea></td>
+                    <td>
+                        <textarea id="address" name="address" rows="4"></textarea>
+                    </td>
                 </tr>
                 <tr>
                     <td class="col"><label for="favcolor">สีที่ชอบ</label></td>
@@ -90,4 +101,5 @@
     </div>
 
 </body>
+
 </html>
